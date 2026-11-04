@@ -13,10 +13,12 @@ and this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 - npm script `lint` now also automatically fix source code problems.
 - Engine versions now use caret `^` instead of `.x` to preserve the exact version used in template.
 - Changed the way to set up ESLint configuration files.
-- Updated template to use latest LTS Node.js 18 and npm 9.
+- Updated template to use Node.js 26 and npm 11.
+- Migrated tests from AVA to the built-in Node.js test runner.
 - Update dependencies version.
 ### Removed
 - Deprecated npm script `fix`, use `lint` instead.
+- Removed AVA in favor of the built-in Node.js test runner.
 ### Fixed
 - Avoid `tsc --build test` generate output next to `.ts` source code.
 
