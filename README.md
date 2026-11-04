@@ -1,7 +1,14 @@
 # typescript-project-template
-TypeScript Node.js project template. Updated for Node.js 26.
+TypeScript Node.js project template.
 
 As a template, license is internally set to private but feel free to use this template as your new project starter.
+
+## Tech stack
+- Runtime: Node.js
+- Package Manager: npm
+- Code Quality: ESLint
+- Build: TypeScript compiler (`tsc`)
+- Testing: Node.js built-in test runner via `ts-node`
 
 ## Setup
 Base on project type, the following amendment on the project files can be considered.
