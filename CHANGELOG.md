@@ -7,22 +7,27 @@ and this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 ## [Unreleased]
 ### Added
 - Remove `dist` directory before build using `rimraf`.
-- Set `declarationMap` to `true` in `tsconfig-base.json` for [library source code navigation in a monorpeo].
-- Set `declaratioremoveCommentsnMap` to `true` in `tsconfig-base.json`.
+- Use `@tsconfig/node26` as the base for the shared TypeScript configuration.
+- Enable `declarationMap` for [library source navigation in a monorepo].
+- Enable `removeComments` to reduce generated output size.
+- Enable `erasableSyntaxOnly` to restrict code to TypeScript syntax supported by Node.js type stripping.
+- Enable `verbatimModuleSyntax` to preserve module syntax and require explicit type-only imports.
 ### Changed
+- Update template's runtime and compiler baseline to Node.js 26, npm 11, and TypeScript 7.
+- Emit ESM instead of CommonJS so Node.js can run the TypeScript source using its native type stripping.
 - npm script `lint` now also automatically fix source code problems.
+- Use Node.js runtime to run tests directly to reduce package dependency.
+- Move source build settings into the root-level` tsconfig.build.json`, keeping shared TypeScript settings in `tsconfig.json` and remove the test-specific config.
 - Engine versions now use caret `^` instead of `.x` to preserve the exact version used in template.
 - Changed the way to set up ESLint configuration files.
-- Updated template to use Node.js 26 and npm 11.
 - Migrated tests from AVA to the built-in Node.js test runner.
 - Migrate indentation from tab to space to align with modern practice.
 - Clean up `.gitignore` to keep it simple.
 - Update dependencies version.
 ### Removed
 - Deprecated npm script `fix`, use `lint` instead.
-- Removed AVA in favor of the built-in Node.js test runner.
+- Remove AVA and `ts-node` in favor of running tests directly with Node.js runtime using Node.js test runner.
 ### Fixed
-- Avoid `tsc --build test` generate output next to `.ts` source code.
 - Add missing trailing slash to `.github` in `.npmignore` to indicate it is a directory.
 
 ## [3.0.0] - 2022-03-01
@@ -97,4 +102,4 @@ and this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 [1.2.0]: https://github.com/VeryCrazyDog/typescript-project-template/compare/1.1.0...1.2.0
 [1.1.0]: https://github.com/VeryCrazyDog/typescript-project-template/compare/1.0.0...1.1.0
 [1.0.0]: https://github.com/VeryCrazyDog/typescript-project-template/releases/tag/1.0.0
-[library source code navigation in a monorpeo]: https://stackoverflow.com/questions/54459847/vscode-lerna-typescript-monorepo-code-navigation
+[library source navigation in a monorepo]: https://stackoverflow.com/questions/54459847/vscode-lerna-typescript-monorepo-code-navigation
