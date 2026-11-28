@@ -1,5 +1,5 @@
 {
-	"extends": ["../.eslintrc.json"],
-	"ignorePatterns": ["!**/*"],
-	"parserOptions": { "project": "src/tsconfig.json" }
+  "extends": ["../.eslintrc.json"],
+  "ignorePatterns": ["!**/*"],
+  "parserOptions": { "project": "src/tsconfig.json" }
 }

@@ -15,6 +15,7 @@ and this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 - Changed the way to set up ESLint configuration files.
 - Updated template to use Node.js 26 and npm 11.
 - Migrated tests from AVA to the built-in Node.js test runner.
+- Migrate indentation from tab to space to align with modern practice.
 - Clean up `.gitignore` to keep it simple.
 - Update dependencies version.
 ### Removed
