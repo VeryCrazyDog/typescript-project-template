@@ -21,6 +21,7 @@ and this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 - Removed AVA in favor of the built-in Node.js test runner.
 ### Fixed
 - Avoid `tsc --build test` generate output next to `.ts` source code.
+- Add missing trailing slash to `.github` in `.npmignore` to indicate it is a directory.
 
 ## [3.0.0] - 2022-03-01
 ### Added

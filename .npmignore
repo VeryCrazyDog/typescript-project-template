@@ -1,6 +1,6 @@
 *.tgz
 *.tsbuildinfo
 .eslintrc.json
-.github
+.github/
 doc/
 test/
