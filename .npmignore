@@ -2,6 +2,5 @@
 *.tsbuildinfo
 .eslintrc.json
 .github
-ava.config.cjs
 doc/
 test/
