@@ -4,8 +4,5 @@ dist/
 # Dependency
 node_modules/
 
-# Documentation
-*.md
-
 # Metadata
 package-lock.json
