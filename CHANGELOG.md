@@ -9,39 +9,34 @@ and this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 
 ### Added
 
-- Enable formatter to cover non-code files.
-- Remove `dist` directory before build using `rimraf`.
-- Use `@tsconfig/node26` as the base for the shared TypeScript configuration.
-- Enable `declarationMap` for [library source navigation in a monorepo].
-- Enable `removeComments` to reduce generated output size.
-- Enable `erasableSyntaxOnly` to restrict code to TypeScript syntax supported by Node.js type stripping.
-- Enable `verbatimModuleSyntax` to preserve module syntax and require explicit type-only imports.
-- Enable `noImplicitOverride`, `noImplicitReturns`, and `noUncheckedIndexedAccess` for stricter type checking.
+- Add Prettier to format source, configuration, and documentation files.
+- Add stricter TypeScript options, including `noImplicitOverride`, `noImplicitReturns`, `noUncheckedIndexedAccess`, `erasableSyntaxOnly`, and `verbatimModuleSyntax`.
+- Add declaration maps for library source navigation and remove comments to reduce generated output size.
 
 ### Changed
 
-- Replace deprecated `eslint-config-standard-with-typescript` with `prettier` and `typescript-eslint`.
-- Add separate format and lint NPM scripts, plus combined `check` and `fix` scripts.
-- Update template's runtime and compiler baseline to Node.js 26, npm 11, and TypeScript 6.
-- Emit ESM instead of CommonJS so Node.js can run the TypeScript source using its native type stripping.
-- Use Node.js runtime to run tests directly to reduce package dependency.
-- Move source build settings into the root-level` tsconfig.build.json`, keeping shared TypeScript settings in `tsconfig.json` and remove the test-specific config.
-- Engine versions now use caret `^` instead of `.x` to preserve the exact version used in template.
-- Changed the way to set up ESLint configuration files.
-- Migrated tests from AVA to the built-in Node.js test runner.
-- Migrate indentation from tab to space to align with modern practice.
-- Clean up `.gitignore` to keep it simple.
-- Update dependencies version.
-- Replaced application code example from simple `add` function by an HTTP server to demonstrate unit tests and end-to-end tests.
+- Update the runtime and toolchain to Node.js 26, npm 11, and TypeScript 6.
+- Replace the simple `add` application example with an HTTP server and unit and end-to-end test examples to demonstrate testing.
+- Emit ESM instead of CommonJS so Node.js can run the TypeScript source using native type stripping.
+- Migrate tests from AVA to the built-in Node.js test runner to reduce package dependencies.
+- Replace deprecated `eslint-config-standard-with-typescript` with ESLint flat config, Prettier, and `typescript-eslint`.
+- Move source build settings into `tsconfig.build.json` and shared settings into `tsconfig.json`.
+- Use `@tsconfig/node26` as the base for the shared TypeScript configuration.
+- Add separate formatting and linting scripts, plus combined `check` and `fix` scripts.
+- Remove `dist` before builds using `rimraf`.
+- Use caret engine versions to preserve compatible Node.js and npm versions.
+- Migrate indentation from tabs to spaces.
+- Simplify `.gitignore` and update the README setup guidance and dependencies.
 
 ### Removed
 
-- Remove legacy `.eslintrc.json` files in favor of ESLint flat config.
-- Remove AVA and `ts-node` in favor of running tests directly with Node.js runtime using Node.js test runner.
+- Remove legacy `.eslintrc.json` files.
+- Remove AVA and `ts-node`.
+- Remove the test-specific TypeScript configuration and legacy `tsconfig-base.json`.
 
 ### Fixed
 
-- Add missing trailing slash to `.github` in `.npmignore` to indicate it is a directory.
+- Add the missing trailing slash to `.github/` in `.npmignore`.
 
 ## [3.0.0] - 2022-03-01
 
@@ -134,4 +129,3 @@ and this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 [1.2.0]: https://github.com/VeryCrazyDog/typescript-project-template/compare/1.1.0...1.2.0
 [1.1.0]: https://github.com/VeryCrazyDog/typescript-project-template/compare/1.0.0...1.1.0
 [1.0.0]: https://github.com/VeryCrazyDog/typescript-project-template/releases/tag/1.0.0
-[library source navigation in a monorepo]: https://stackoverflow.com/questions/54459847/vscode-lerna-typescript-monorepo-code-navigation
