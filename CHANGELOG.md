@@ -13,7 +13,7 @@ and this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 - Enable `erasableSyntaxOnly` to restrict code to TypeScript syntax supported by Node.js type stripping.
 - Enable `verbatimModuleSyntax` to preserve module syntax and require explicit type-only imports.
 ### Changed
-- Update template's runtime and compiler baseline to Node.js 26, npm 11, and TypeScript 7.
+- Update template's runtime and compiler baseline to Node.js 26, npm 11, and TypeScript 6.
 - Emit ESM instead of CommonJS so Node.js can run the TypeScript source using its native type stripping.
 - npm script `lint` now also automatically fix source code problems.
 - Use Node.js runtime to run tests directly to reduce package dependency.
