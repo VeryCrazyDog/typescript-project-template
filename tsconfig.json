@@ -3,6 +3,9 @@
   "extends": "@tsconfig/node26/tsconfig.json",
   "compilerOptions": {
     // Type checking options
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUncheckedIndexedAccess": true,
     "strict": true,
     // Modules options
     "rewriteRelativeImportExtensions": true,

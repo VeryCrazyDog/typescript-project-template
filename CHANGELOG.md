@@ -16,6 +16,7 @@ and this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 - Enable `removeComments` to reduce generated output size.
 - Enable `erasableSyntaxOnly` to restrict code to TypeScript syntax supported by Node.js type stripping.
 - Enable `verbatimModuleSyntax` to preserve module syntax and require explicit type-only imports.
+- Enable `noImplicitOverride`, `noImplicitReturns`, and `noUncheckedIndexedAccess` for stricter type checking.
 
 ### Changed
 
