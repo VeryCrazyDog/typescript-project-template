@@ -13,9 +13,10 @@ and this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 - Enable `erasableSyntaxOnly` to restrict code to TypeScript syntax supported by Node.js type stripping.
 - Enable `verbatimModuleSyntax` to preserve module syntax and require explicit type-only imports.
 ### Changed
+- Replace deprecated `eslint-config-standard-with-typescript` with `prettier` and `typescript-eslint`.
+- Add separate format and lint NPM scripts, plus combined `check` and `fix` scripts.
 - Update template's runtime and compiler baseline to Node.js 26, npm 11, and TypeScript 6.
 - Emit ESM instead of CommonJS so Node.js can run the TypeScript source using its native type stripping.
-- npm script `lint` now also automatically fix source code problems.
 - Use Node.js runtime to run tests directly to reduce package dependency.
 - Move source build settings into the root-level` tsconfig.build.json`, keeping shared TypeScript settings in `tsconfig.json` and remove the test-specific config.
 - Engine versions now use caret `^` instead of `.x` to preserve the exact version used in template.
@@ -25,7 +26,7 @@ and this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 - Clean up `.gitignore` to keep it simple.
 - Update dependencies version.
 ### Removed
-- Deprecated npm script `fix`, use `lint` instead.
+- Remove legacy `.eslintrc.json` files in favor of ESLint flat config.
 - Remove AVA and `ts-node` in favor of running tests directly with Node.js runtime using Node.js test runner.
 ### Fixed
 - Add missing trailing slash to `.github` in `.npmignore` to indicate it is a directory.

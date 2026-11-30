@@ -6,7 +6,7 @@ As a template, license is internally set to private but feel free to use this te
 ## Tech stack
 - Runtime: Node.js
 - Package Manager: npm
-- Code Quality: ESLint
+- Code Quality: Prettier and ESLint
 - Build: TypeScript compiler (`tsc`)
 - Testing: Node.js built-in test runner and native TypeScript type stripping
 
@@ -14,9 +14,7 @@ As a template, license is internally set to private but feel free to use this te
 Base on project type, the following amendment on the project files can be considered.
 
 For all projects:
-1. Review lint rules in `.eslintrc.json` and remove unwanted lint rules.
-2. If no test will be implemented, consider adding flag `--no-error-on-unmatched-pattern` to `eslint`
-   in npm scripts `lint` and `fix` to avoid error due to unmatched pattern.
+1. Review lint rules in `eslint.config.mjs` and remove unwanted lint rules.
 
 For application projects:
 1. In `tsconfig.json`, the following options can consider to be removed.
