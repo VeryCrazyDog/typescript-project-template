@@ -1,24 +1,20 @@
 {
   // TSConfig reference: https://www.typescriptlang.org/tsconfig
-  // Configured based on https://stackoverflow.com/a/72380008
+  "extends": "@tsconfig/node26/tsconfig.json",
   "compilerOptions": {
     // Type checking options
     "strict": true,
     // Modules options
-    "module": "CommonJS",
+    "rewriteRelativeImportExtensions": true,
     // Emit options
     "declaration": true,
     "declarationMap": true,
-    "outDir": "dist",
+    "outDir": "./dist",
     "removeComments": true,
     "sourceMap": true,
     // Interop constraints options
-    "esModuleInterop": true,
+    "erasableSyntaxOnly": true,
     "forceConsistentCasingInFileNames": true,
-    // Language and environment options
-    "lib": [ "ES2022" ],
-    "target": "ES2022",
-    // Completeness options
-    "skipLibCheck": true
+    "verbatimModuleSyntax": true
   }
 }
