@@ -28,7 +28,11 @@
     "check": " npm run lint && npm run format:check",
     "fix": "npm run lint:fix && npm run format",
     "build": "rimraf ./dist && tsc --project ./tsconfig.build.json",
-    "test": "node --test ./test",
+    "test:unit": "node --test **/*.test.ts",
+    "test:e2e": "node --test **/*.e2e-test.ts",
+    "test": "npm run test:unit",
+    "e2e": "npm run test:e2e",
+    "start": "node ./src/index.ts",
     "prepack": "npm run build"
   },
   "license": "UNLICENSED",

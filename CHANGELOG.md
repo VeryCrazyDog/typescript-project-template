@@ -32,6 +32,7 @@ and this module adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 - Migrate indentation from tab to space to align with modern practice.
 - Clean up `.gitignore` to keep it simple.
 - Update dependencies version.
+- Replaced application code example from simple `add` function by an HTTP server to demonstrate unit tests and end-to-end tests.
 
 ### Removed
 
